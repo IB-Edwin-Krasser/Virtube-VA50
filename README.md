@@ -1,12 +1,10 @@
 # Virtube-VA50 - Software
 <img width="1500" height="1081" alt="AmpLightFront" src="https://github.com/user-attachments/assets/f70892f7-6486-40b8-8978-b6342a517ef4" />
 
-"Virtube Amps VA50" – Virtueller Vollröhrenverstärker: So habe ich das "Kastl" genannt. Nun gebe ich die Fertigunsdaten der Hardware sowie das Software-Grundgerüst frei. Und die letzte Software-Version.
+"Virtube Amps VA50" – Virtueller Vollröhrenverstärker: So habe ich das "Kastl" genannt. Nun gebe ich die Fertigunsdaten der Hardware sowie das Software-Grundgerüst frei (https://github.com/IB-Edwin-Krasser/Virtube-DIY). Und die letzte Software-Version.
 
 * 260707_Virtube.hex: Das Programm.
-
 * Virtube - Manual - De.pdf: Handbuch zum Gerät mit diesem Programm.
- 
 
 * Lizenzvereinbarung für Endbenutzer (Freeware – Nur nicht-kommerzielle Nutzung), Copyright (c) 2026 Ingenieurbüro Edwin Krasser. Alle Rechte vorbehalten.
 1. Nutzungsrecht: Der Urheber gewährt Ihnen hiermit ein nicht-exklusives, nicht-übertragbares Recht, diese Software (in kompilierter Form) kostenlos für rein private, bildungsbezogene oder sonstige nicht-kommerzielle Zwecke zu installieren und zu nutzen.
