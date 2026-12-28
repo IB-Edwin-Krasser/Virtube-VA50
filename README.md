@@ -6,6 +6,12 @@
 * 260707_Virtube.hex: Das Programm (7. Juli2026). Der Quellcode kann aus lizenzrechtlichen Gründen nicht frei gegeben werden. Jedoch das Grundgerüst, siehe https://github.com/IB-Edwin-Krasser/Virtube-DIY.
 * Virtube - Manual - De.pdf: Handbuch zum Gerät mit diesem Programm.
 
+* 241006_VirtubePC-Linux.zip: Die Linux-Software zur Steuerung des Virtube VA50.
+* 241109_VirtubePC-Windows.zip: Die Windows-Software zur Steuerung des Virtube VA50.
+* 250304_VirtubeMacOSX-Intel.zip: Die Intel-Mac-Software zur Steuerung des Virtube VA50.
+* 250520_VirtubeMacOSX-Apple.zip: Die Apple-Mac-Software zur Steuerung des Virtube VA50.
+* Virtube - PCSW - De.pdf: Hndbuch für die Software zur Steuerung des Virtube VA50.
+
 * Lizenzvereinbarung für Endbenutzer (Freeware – Nur nicht-kommerzielle Nutzung), Copyright (c) 2026 Ingenieurbüro Edwin Krasser. Alle Rechte vorbehalten.
 1. Nutzungsrecht: Der Urheber gewährt Ihnen hiermit ein nicht-exklusives, nicht-übertragbares Recht, diese Software (in kompilierter Form) kostenlos für rein private, bildungsbezogene oder sonstige nicht-kommerzielle Zwecke zu installieren und zu nutzen.
 2. Einschränkungen: Es ist Ihnen untersagt:
