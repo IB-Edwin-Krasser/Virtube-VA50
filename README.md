@@ -3,7 +3,7 @@
 
 "Virtube Amps VA50" – Virtueller Vollröhrenverstärker: So habe ich das "Kastl" genannt. Nun gebe ich die Fertigunsdaten der Hardware sowie das Software-Grundgerüst frei (https://github.com/IB-Edwin-Krasser/Virtube-DIY). Und die letzte Software-Version.
 
-* 260707_Virtube.hex: Das Programm.
+* 260707_Virtube.hex: Das Programm (7. Juli2026).
 * Virtube - Manual - De.pdf: Handbuch zum Gerät mit diesem Programm.
 
 * Lizenzvereinbarung für Endbenutzer (Freeware – Nur nicht-kommerzielle Nutzung), Copyright (c) 2026 Ingenieurbüro Edwin Krasser. Alle Rechte vorbehalten.
